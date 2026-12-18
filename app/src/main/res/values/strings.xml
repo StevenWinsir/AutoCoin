@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">金币助手</string>
+    <string name="a11y_label">金币助手 · 自动操作</string>
+    <string name="a11y_description">金币助手用它读取当前屏幕内容、截图，并模拟点击、滑动、返回，按你配置的提示词自动看广告领金币。截图和界面文字只发送到你在配置页填写的模型地址；API Key 只保存在本机。运行中点悬浮条 ■ 或长按音量减约 1 秒可立即停止。</string>
+</resources>

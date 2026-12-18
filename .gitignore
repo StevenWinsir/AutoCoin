@@ -1,0 +1,10 @@
+.gradle/
+build/
+local.properties
+.idea/
+*.iml
+.DS_Store
+.kotlin/
+
+# 正式包签名：密钥只在本机，丢了就无法覆盖升级，请另外备份 keystore/ 目录
+keystore/

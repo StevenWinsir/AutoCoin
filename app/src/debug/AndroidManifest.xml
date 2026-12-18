@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <application>
+        <!--
+            仅 debug 包：供电脑通过 adb 发调试命令（采样/点击/启动）。
+            只有持有 DUMP 权限的发送方（adb shell）能发，普通 App 无法触发。
+        -->
+        <receiver
+            android:name="com.autocoin.assistant.debug.DebugCommandReceiver"
+            android:exported="true"
+            android:permission="android.permission.DUMP" />
+        <!-- 仅 debug：模拟广告页（量等待精度） -->
+        <activity
+            android:name="com.autocoin.assistant.debug.FakeAdActivity"
+            android:exported="true"
+            android:excludeFromRecents="true"
+            android:theme="@android:style/Theme.DeviceDefault.NoActionBar" />
+        <!-- 仅 debug：模拟刷视频的视频流（金币计时挂件） -->
+        <activity
+            android:name="com.autocoin.assistant.debug.FakeFeedActivity"
+            android:exported="true"
+            android:excludeFromRecents="true"
+            android:theme="@android:style/Theme.DeviceDefault.NoActionBar" />
+        <!-- 仅 debug（v1.3.2）：模拟任务页 + 低金币弹窗（测放弃不看的计数） -->
+        <activity
+            android:name="com.autocoin.assistant.debug.FakeTaskActivity"
+            android:exported="true"
+            android:excludeFromRecents="true"
+            android:theme="@android:style/Theme.DeviceDefault.NoActionBar" />
+    </application>
+</manifest>
